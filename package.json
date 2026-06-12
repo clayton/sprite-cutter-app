@@ -7,7 +7,7 @@
     "deploy:dry-run": "npm run build"
   },
   "devDependencies": {
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "wrangler": "^4.86.0"
   },
   "dependencies": {
