@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.0",
-    "wrangler": "^4.86.0"
+    "wrangler": "^4.103.0"
   },
   "dependencies": {
     "@codemirror/lang-json": "^6.0.2",
